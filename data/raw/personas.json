@@ -1,0 +1,380 @@
+[
+  {
+    "id": "E01",
+    "nombre": "Ana",
+    "apellido": "Gómez",
+    "rol": "Científico/a de datos",
+    "horas_semanales": 30,
+    "antiguedad_meses": 83,
+    "habilidades": {
+      "python": 3,
+      "gestion": 3,
+      "bi": 2,
+      "sql": 2,
+      "ml": 5
+    }
+  },
+  {
+    "id": "E02",
+    "nombre": "Bruno",
+    "apellido": "Pereyra",
+    "rol": "Desarrollador/a backend",
+    "horas_semanales": 30,
+    "antiguedad_meses": 91,
+    "habilidades": {
+      "python": 3,
+      "gestion": 3,
+      "qa": 2
+    }
+  },
+  {
+    "id": "E03",
+    "nombre": "Carla",
+    "apellido": "Ibáñez",
+    "rol": "Analista QA",
+    "horas_semanales": 40,
+    "antiguedad_meses": 43,
+    "habilidades": {
+      "frontend": 4,
+      "cloud": 2,
+      "sql": 3,
+      "qa": 5
+    }
+  },
+  {
+    "id": "E04",
+    "nombre": "Diego",
+    "apellido": "Ferreyra",
+    "rol": "Ingeniero/a de datos",
+    "horas_semanales": 40,
+    "antiguedad_meses": 20,
+    "habilidades": {
+      "sql": 2,
+      "bi": 2
+    }
+  },
+  {
+    "id": "E05",
+    "nombre": "Elena",
+    "apellido": "Suárez",
+    "rol": "Desarrollador/a frontend",
+    "horas_semanales": 20,
+    "antiguedad_meses": 56,
+    "habilidades": {
+      "gestion": 4,
+      "bi": 2,
+      "frontend": 5
+    }
+  },
+  {
+    "id": "E06",
+    "nombre": "Facundo",
+    "apellido": "Ríos",
+    "rol": "Desarrollador/a frontend",
+    "horas_semanales": 20,
+    "antiguedad_meses": 13,
+    "habilidades": {
+      "frontend": 4,
+      "bi": 3
+    }
+  },
+  {
+    "id": "E07",
+    "nombre": "Gabriela",
+    "apellido": "Molina",
+    "rol": "Analista BI",
+    "horas_semanales": 40,
+    "antiguedad_meses": 28,
+    "habilidades": {
+      "sql": 2,
+      "bi": 5,
+      "python": 4,
+      "gestion": 5
+    }
+  },
+  {
+    "id": "E08",
+    "nombre": "Hernán",
+    "apellido": "Castro",
+    "rol": "Ingeniero/a de datos",
+    "horas_semanales": 30,
+    "antiguedad_meses": 67,
+    "habilidades": {
+      "bi": 2,
+      "sql": 3,
+      "gestion": 3
+    }
+  },
+  {
+    "id": "E09",
+    "nombre": "Inés",
+    "apellido": "Ledesma",
+    "rol": "Analista QA",
+    "horas_semanales": 30,
+    "antiguedad_meses": 12,
+    "habilidades": {
+      "bi": 3,
+      "qa": 4,
+      "frontend": 2
+    }
+  },
+  {
+    "id": "E10",
+    "nombre": "Julián",
+    "apellido": "Acosta",
+    "rol": "Analista BI",
+    "horas_semanales": 40,
+    "antiguedad_meses": 58,
+    "habilidades": {
+      "cloud": 3,
+      "bi": 4,
+      "python": 3
+    }
+  },
+  {
+    "id": "E11",
+    "nombre": "Karina",
+    "apellido": "Benítez",
+    "rol": "Analista BI",
+    "horas_semanales": 40,
+    "antiguedad_meses": 36,
+    "habilidades": {
+      "cloud": 3,
+      "sql": 4,
+      "bi": 5,
+      "qa": 5
+    }
+  },
+  {
+    "id": "E12",
+    "nombre": "Lucas",
+    "apellido": "Domínguez",
+    "rol": "Científico/a de datos",
+    "horas_semanales": 20,
+    "antiguedad_meses": 27,
+    "habilidades": {
+      "frontend": 2,
+      "cloud": 2,
+      "ml": 4
+    }
+  },
+  {
+    "id": "E13",
+    "nombre": "Marina",
+    "apellido": "Quiroga",
+    "rol": "Ingeniero/a de datos",
+    "horas_semanales": 20,
+    "antiguedad_meses": 95,
+    "habilidades": {
+      "sql": 5,
+      "qa": 5,
+      "cloud": 5,
+      "python": 4
+    }
+  },
+  {
+    "id": "E14",
+    "nombre": "Nicolás",
+    "apellido": "Vera",
+    "rol": "Analista BI",
+    "horas_semanales": 30,
+    "antiguedad_meses": 66,
+    "habilidades": {
+      "python": 4,
+      "qa": 2,
+      "frontend": 4,
+      "bi": 5
+    }
+  },
+  {
+    "id": "E15",
+    "nombre": "Olivia",
+    "apellido": "Paz",
+    "rol": "Analista QA",
+    "horas_semanales": 20,
+    "antiguedad_meses": 88,
+    "habilidades": {
+      "qa": 4,
+      "gestion": 3,
+      "ml": 3
+    }
+  },
+  {
+    "id": "E16",
+    "nombre": "Pablo",
+    "apellido": "Ojeda",
+    "rol": "Desarrollador/a frontend",
+    "horas_semanales": 30,
+    "antiguedad_meses": 77,
+    "habilidades": {
+      "gestion": 3,
+      "qa": 3,
+      "frontend": 4
+    }
+  },
+  {
+    "id": "E17",
+    "nombre": "Rocío",
+    "apellido": "Medina",
+    "rol": "Analista BI",
+    "horas_semanales": 30,
+    "antiguedad_meses": 15,
+    "habilidades": {
+      "python": 2,
+      "frontend": 2,
+      "bi": 4,
+      "cloud": 4
+    }
+  },
+  {
+    "id": "E18",
+    "nombre": "Santiago",
+    "apellido": "Luna",
+    "rol": "Desarrollador/a backend",
+    "horas_semanales": 20,
+    "antiguedad_meses": 76,
+    "habilidades": {
+      "frontend": 2,
+      "python": 5
+    }
+  },
+  {
+    "id": "E19",
+    "nombre": "Tamara",
+    "apellido": "Godoy",
+    "rol": "Ingeniero/a de datos",
+    "horas_semanales": 40,
+    "antiguedad_meses": 75,
+    "habilidades": {
+      "sql": 5,
+      "qa": 3
+    }
+  },
+  {
+    "id": "E20",
+    "nombre": "Ulises",
+    "apellido": "Rojas",
+    "rol": "Ingeniero/a de datos",
+    "horas_semanales": 40,
+    "antiguedad_meses": 23,
+    "habilidades": {
+      "cloud": 4,
+      "sql": 5,
+      "frontend": 4,
+      "qa": 5
+    }
+  },
+  {
+    "id": "E21",
+    "nombre": "Valeria",
+    "apellido": "Navarro",
+    "rol": "Ingeniero/a de datos",
+    "horas_semanales": 30,
+    "antiguedad_meses": 83,
+    "habilidades": {
+      "sql": 4,
+      "python": 2
+    }
+  },
+  {
+    "id": "E22",
+    "nombre": "Walter",
+    "apellido": "Sosa",
+    "rol": "Líder de proyecto",
+    "horas_semanales": 20,
+    "antiguedad_meses": 12,
+    "habilidades": {
+      "python": 2,
+      "gestion": 3
+    }
+  },
+  {
+    "id": "E23",
+    "nombre": "Ximena",
+    "apellido": "Correa",
+    "rol": "Desarrollador/a frontend",
+    "horas_semanales": 30,
+    "antiguedad_meses": 5,
+    "habilidades": {
+      "python": 4,
+      "frontend": 5,
+      "sql": 3
+    }
+  },
+  {
+    "id": "E24",
+    "nombre": "Yamila",
+    "apellido": "Ortiz",
+    "rol": "Líder de proyecto",
+    "horas_semanales": 20,
+    "antiguedad_meses": 2,
+    "habilidades": {
+      "gestion": 5,
+      "cloud": 3
+    }
+  },
+  {
+    "id": "E25",
+    "nombre": "Zoe",
+    "apellido": "Herrera",
+    "rol": "Ingeniero/a cloud",
+    "horas_semanales": 40,
+    "antiguedad_meses": 4,
+    "habilidades": {
+      "cloud": 5,
+      "bi": 2,
+      "gestion": 2,
+      "frontend": 2,
+      "ml": 3
+    }
+  },
+  {
+    "id": "E26",
+    "nombre": "Agustín",
+    "apellido": "Figueroa",
+    "rol": "Líder de proyecto",
+    "horas_semanales": 30,
+    "antiguedad_meses": 62,
+    "habilidades": {
+      "sql": 3,
+      "gestion": 5
+    }
+  },
+  {
+    "id": "E27",
+    "nombre": "Belén",
+    "apellido": "Giménez",
+    "rol": "Analista BI",
+    "horas_semanales": 40,
+    "antiguedad_meses": 2,
+    "habilidades": {
+      "bi": 3,
+      "cloud": 2
+    }
+  },
+  {
+    "id": "E28",
+    "nombre": "Camila",
+    "apellido": "Aguirre",
+    "rol": "Analista QA",
+    "horas_semanales": 30,
+    "antiguedad_meses": 29,
+    "habilidades": {
+      "qa": 2,
+      "frontend": 2
+    }
+  },
+  {
+    "id": "E29",
+    "nombre": "Damián",
+    "apellido": "Peralta",
+    "rol": "Ingeniero/a cloud",
+    "horas_semanales": 40,
+    "antiguedad_meses": 2,
+    "habilidades": {
+      "cloud": 5,
+      "gestion": 2,
+      "sql": 3
+    }
+  }
+]

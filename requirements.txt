@@ -1,0 +1,18 @@
+# Versiones mínimas; probado con Python 3.12.
+fastapi>=0.115
+uvicorn>=0.32
+pydantic>=2.9
+pyyaml>=6.0
+python-dotenv>=1.0
+ortools>=9.11
+langgraph>=0.2.60
+chromadb>=0.5.23
+numpy>=1.26
+scikit-learn>=1.5
+httpx>=0.27
+anthropic>=0.42
+sentence-transformers>=3.3
+pytest>=8.3
+ruff>=0.8
+# Opcionales según config.yaml:
+#   openai>=1.58                 (llm.proveedor: openai)

@@ -1,0 +1,830 @@
+[
+  {
+    "id": "P01",
+    "nombre": "Reportería regulatoria 01",
+    "cliente": "Agro Litoral",
+    "semana_inicio": 19,
+    "duracion_semanas": 10,
+    "critico": true,
+    "nivel_minimo": 3,
+    "requerimientos": {
+      "qa": 10,
+      "frontend": 8
+    }
+  },
+  {
+    "id": "P02",
+    "nombre": "Data lake 02",
+    "cliente": "Agro Litoral",
+    "semana_inicio": 13,
+    "duracion_semanas": 12,
+    "critico": true,
+    "nivel_minimo": 2,
+    "requerimientos": {
+      "ml": 8,
+      "python": 20
+    }
+  },
+  {
+    "id": "P03",
+    "nombre": "Migración a la nube 03",
+    "cliente": "Telco Andina",
+    "semana_inicio": 21,
+    "duracion_semanas": 5,
+    "critico": true,
+    "nivel_minimo": 2,
+    "requerimientos": {
+      "sql": 20,
+      "frontend": 20,
+      "gestion": 8
+    }
+  },
+  {
+    "id": "P04",
+    "nombre": "Data lake 04",
+    "cliente": "Logística Sur",
+    "semana_inicio": 23,
+    "duracion_semanas": 5,
+    "critico": true,
+    "nivel_minimo": 3,
+    "requerimientos": {
+      "bi": 10,
+      "frontend": 12
+    }
+  },
+  {
+    "id": "P05",
+    "nombre": "Migración a la nube 05",
+    "cliente": "Retail Norte",
+    "semana_inicio": 19,
+    "duracion_semanas": 11,
+    "critico": true,
+    "nivel_minimo": 2,
+    "requerimientos": {
+      "ml": 20,
+      "gestion": 12
+    }
+  },
+  {
+    "id": "P06",
+    "nombre": "Migración a la nube 06",
+    "cliente": "Seguros del Plata",
+    "semana_inicio": 21,
+    "duracion_semanas": 6,
+    "critico": true,
+    "nivel_minimo": 3,
+    "requerimientos": {
+      "frontend": 20
+    }
+  },
+  {
+    "id": "P07",
+    "nombre": "Automatización de pruebas 07",
+    "cliente": "Retail Norte",
+    "semana_inicio": 13,
+    "duracion_semanas": 12,
+    "critico": true,
+    "nivel_minimo": 2,
+    "requerimientos": {
+      "sql": 12,
+      "gestion": 12,
+      "ml": 20
+    }
+  },
+  {
+    "id": "P08",
+    "nombre": "Data lake 08",
+    "cliente": "Agro Litoral",
+    "semana_inicio": 23,
+    "duracion_semanas": 7,
+    "critico": true,
+    "nivel_minimo": 2,
+    "requerimientos": {
+      "cloud": 8
+    }
+  },
+  {
+    "id": "P09",
+    "nombre": "Tablero de indicadores 09",
+    "cliente": "Salud Integral",
+    "semana_inicio": 19,
+    "duracion_semanas": 10,
+    "critico": false,
+    "nivel_minimo": 3,
+    "requerimientos": {
+      "ml": 10,
+      "frontend": 16
+    }
+  },
+  {
+    "id": "P10",
+    "nombre": "Integración de sistemas 10",
+    "cliente": "Salud Integral",
+    "semana_inicio": 24,
+    "duracion_semanas": 12,
+    "critico": false,
+    "nivel_minimo": 3,
+    "requerimientos": {
+      "python": 20,
+      "gestion": 20,
+      "qa": 10
+    }
+  },
+  {
+    "id": "P11",
+    "nombre": "Tablero de indicadores 11",
+    "cliente": "Banco Austral",
+    "semana_inicio": 17,
+    "duracion_semanas": 10,
+    "critico": false,
+    "nivel_minimo": 2,
+    "requerimientos": {
+      "frontend": 10,
+      "qa": 8
+    }
+  },
+  {
+    "id": "P12",
+    "nombre": "Integración de sistemas 12",
+    "cliente": "Salud Integral",
+    "semana_inicio": 24,
+    "duracion_semanas": 9,
+    "critico": false,
+    "nivel_minimo": 2,
+    "requerimientos": {
+      "ml": 10,
+      "sql": 12,
+      "qa": 16
+    }
+  },
+  {
+    "id": "P13",
+    "nombre": "Integración de sistemas 13",
+    "cliente": "Energía Pampa",
+    "semana_inicio": 9,
+    "duracion_semanas": 7,
+    "critico": true,
+    "nivel_minimo": 3,
+    "requerimientos": {
+      "gestion": 12
+    }
+  },
+  {
+    "id": "P14",
+    "nombre": "Tablero de indicadores 14",
+    "cliente": "Seguros del Plata",
+    "semana_inicio": 14,
+    "duracion_semanas": 8,
+    "critico": false,
+    "nivel_minimo": 3,
+    "requerimientos": {
+      "bi": 12,
+      "gestion": 20,
+      "ml": 16
+    }
+  },
+  {
+    "id": "P15",
+    "nombre": "Automatización de pruebas 15",
+    "cliente": "Banco Austral",
+    "semana_inicio": 6,
+    "duracion_semanas": 12,
+    "critico": true,
+    "nivel_minimo": 3,
+    "requerimientos": {
+      "cloud": 12
+    }
+  },
+  {
+    "id": "P16",
+    "nombre": "Integración de sistemas 16",
+    "cliente": "Telco Andina",
+    "semana_inicio": 7,
+    "duracion_semanas": 9,
+    "critico": true,
+    "nivel_minimo": 2,
+    "requerimientos": {
+      "bi": 12,
+      "ml": 16,
+      "python": 8
+    }
+  },
+  {
+    "id": "P17",
+    "nombre": "Automatización de pruebas 17",
+    "cliente": "Logística Sur",
+    "semana_inicio": 10,
+    "duracion_semanas": 9,
+    "critico": false,
+    "nivel_minimo": 3,
+    "requerimientos": {
+      "cloud": 20,
+      "frontend": 10,
+      "bi": 10
+    }
+  },
+  {
+    "id": "P18",
+    "nombre": "Automatización de pruebas 18",
+    "cliente": "Seguros del Plata",
+    "semana_inicio": 11,
+    "duracion_semanas": 10,
+    "critico": true,
+    "nivel_minimo": 3,
+    "requerimientos": {
+      "python": 16,
+      "ml": 16
+    }
+  },
+  {
+    "id": "P19",
+    "nombre": "Modelo predictivo 19",
+    "cliente": "Logística Sur",
+    "semana_inicio": 31,
+    "duracion_semanas": 11,
+    "critico": true,
+    "nivel_minimo": 2,
+    "requerimientos": {
+      "sql": 12,
+      "ml": 10,
+      "cloud": 10
+    }
+  },
+  {
+    "id": "P20",
+    "nombre": "Reportería regulatoria 20",
+    "cliente": "Energía Pampa",
+    "semana_inicio": 1,
+    "duracion_semanas": 6,
+    "critico": false,
+    "nivel_minimo": 3,
+    "requerimientos": {
+      "sql": 16,
+      "bi": 16,
+      "qa": 10
+    }
+  },
+  {
+    "id": "P21",
+    "nombre": "Portal web 21",
+    "cliente": "Banco Austral",
+    "semana_inicio": 28,
+    "duracion_semanas": 6,
+    "critico": false,
+    "nivel_minimo": 2,
+    "requerimientos": {
+      "gestion": 16
+    }
+  },
+  {
+    "id": "P22",
+    "nombre": "Reportería regulatoria 22",
+    "cliente": "Agro Litoral",
+    "semana_inicio": 46,
+    "duracion_semanas": 6,
+    "critico": false,
+    "nivel_minimo": 3,
+    "requerimientos": {
+      "qa": 16,
+      "gestion": 12,
+      "cloud": 10
+    }
+  },
+  {
+    "id": "P23",
+    "nombre": "Portal web 23",
+    "cliente": "Seguros del Plata",
+    "semana_inicio": 41,
+    "duracion_semanas": 8,
+    "critico": true,
+    "nivel_minimo": 3,
+    "requerimientos": {
+      "gestion": 12,
+      "python": 20
+    }
+  },
+  {
+    "id": "P24",
+    "nombre": "Integración de sistemas 24",
+    "cliente": "Retail Norte",
+    "semana_inicio": 5,
+    "duracion_semanas": 5,
+    "critico": false,
+    "nivel_minimo": 3,
+    "requerimientos": {
+      "ml": 20,
+      "frontend": 16,
+      "sql": 16
+    }
+  },
+  {
+    "id": "P25",
+    "nombre": "Tablero de indicadores 25",
+    "cliente": "Logística Sur",
+    "semana_inicio": 38,
+    "duracion_semanas": 4,
+    "critico": true,
+    "nivel_minimo": 3,
+    "requerimientos": {
+      "qa": 16,
+      "bi": 20,
+      "python": 20
+    }
+  },
+  {
+    "id": "P26",
+    "nombre": "Integración de sistemas 26",
+    "cliente": "Logística Sur",
+    "semana_inicio": 32,
+    "duracion_semanas": 7,
+    "critico": false,
+    "nivel_minimo": 3,
+    "requerimientos": {
+      "python": 10,
+      "bi": 16
+    }
+  },
+  {
+    "id": "P27",
+    "nombre": "Migración a la nube 27",
+    "cliente": "Salud Integral",
+    "semana_inicio": 1,
+    "duracion_semanas": 6,
+    "critico": true,
+    "nivel_minimo": 3,
+    "requerimientos": {
+      "qa": 12,
+      "sql": 10,
+      "bi": 16
+    }
+  },
+  {
+    "id": "P28",
+    "nombre": "Integración de sistemas 28",
+    "cliente": "Banco Austral",
+    "semana_inicio": 37,
+    "duracion_semanas": 9,
+    "critico": false,
+    "nivel_minimo": 2,
+    "requerimientos": {
+      "sql": 12,
+      "bi": 10
+    }
+  },
+  {
+    "id": "P29",
+    "nombre": "Portal web 29",
+    "cliente": "Energía Pampa",
+    "semana_inicio": 2,
+    "duracion_semanas": 5,
+    "critico": true,
+    "nivel_minimo": 2,
+    "requerimientos": {
+      "ml": 20
+    }
+  },
+  {
+    "id": "P30",
+    "nombre": "Data lake 30",
+    "cliente": "Salud Integral",
+    "semana_inicio": 47,
+    "duracion_semanas": 7,
+    "critico": false,
+    "nivel_minimo": 2,
+    "requerimientos": {
+      "sql": 20
+    }
+  },
+  {
+    "id": "P31",
+    "nombre": "Integración de sistemas 31",
+    "cliente": "Energía Pampa",
+    "semana_inicio": 43,
+    "duracion_semanas": 4,
+    "critico": true,
+    "nivel_minimo": 3,
+    "requerimientos": {
+      "bi": 20,
+      "python": 8,
+      "cloud": 20
+    }
+  },
+  {
+    "id": "P32",
+    "nombre": "Data lake 32",
+    "cliente": "Banco Austral",
+    "semana_inicio": 42,
+    "duracion_semanas": 4,
+    "critico": false,
+    "nivel_minimo": 3,
+    "requerimientos": {
+      "frontend": 8
+    }
+  },
+  {
+    "id": "P33",
+    "nombre": "Modelo predictivo 33",
+    "cliente": "Seguros del Plata",
+    "semana_inicio": 45,
+    "duracion_semanas": 10,
+    "critico": false,
+    "nivel_minimo": 3,
+    "requerimientos": {
+      "ml": 16,
+      "frontend": 16
+    }
+  },
+  {
+    "id": "P34",
+    "nombre": "Automatización de pruebas 34",
+    "cliente": "Agro Litoral",
+    "semana_inicio": 6,
+    "duracion_semanas": 8,
+    "critico": false,
+    "nivel_minimo": 3,
+    "requerimientos": {
+      "bi": 12,
+      "qa": 8
+    }
+  },
+  {
+    "id": "P35",
+    "nombre": "Portal web 35",
+    "cliente": "Seguros del Plata",
+    "semana_inicio": 30,
+    "duracion_semanas": 11,
+    "critico": false,
+    "nivel_minimo": 3,
+    "requerimientos": {
+      "cloud": 20,
+      "ml": 8
+    }
+  },
+  {
+    "id": "P36",
+    "nombre": "Integración de sistemas 36",
+    "cliente": "Agro Litoral",
+    "semana_inicio": 4,
+    "duracion_semanas": 12,
+    "critico": false,
+    "nivel_minimo": 3,
+    "requerimientos": {
+      "bi": 16,
+      "frontend": 8
+    }
+  },
+  {
+    "id": "P37",
+    "nombre": "Portal web 37",
+    "cliente": "Logística Sur",
+    "semana_inicio": 32,
+    "duracion_semanas": 5,
+    "critico": false,
+    "nivel_minimo": 3,
+    "requerimientos": {
+      "frontend": 12,
+      "bi": 16
+    }
+  },
+  {
+    "id": "P38",
+    "nombre": "Migración a la nube 38",
+    "cliente": "Salud Integral",
+    "semana_inicio": 5,
+    "duracion_semanas": 8,
+    "critico": true,
+    "nivel_minimo": 3,
+    "requerimientos": {
+      "bi": 12,
+      "ml": 20,
+      "python": 20
+    }
+  },
+  {
+    "id": "P39",
+    "nombre": "Portal web 39",
+    "cliente": "Banco Austral",
+    "semana_inicio": 31,
+    "duracion_semanas": 8,
+    "critico": false,
+    "nivel_minimo": 2,
+    "requerimientos": {
+      "ml": 12,
+      "gestion": 8
+    }
+  },
+  {
+    "id": "P40",
+    "nombre": "Reportería regulatoria 40",
+    "cliente": "Seguros del Plata",
+    "semana_inicio": 18,
+    "duracion_semanas": 4,
+    "critico": false,
+    "nivel_minimo": 3,
+    "requerimientos": {
+      "python": 12
+    }
+  },
+  {
+    "id": "P41",
+    "nombre": "Migración a la nube 41",
+    "cliente": "Agro Litoral",
+    "semana_inicio": 33,
+    "duracion_semanas": 6,
+    "critico": true,
+    "nivel_minimo": 2,
+    "requerimientos": {
+      "qa": 10
+    }
+  },
+  {
+    "id": "P42",
+    "nombre": "Migración a la nube 42",
+    "cliente": "Energía Pampa",
+    "semana_inicio": 10,
+    "duracion_semanas": 6,
+    "critico": false,
+    "nivel_minimo": 3,
+    "requerimientos": {
+      "qa": 16,
+      "cloud": 16,
+      "gestion": 12
+    }
+  },
+  {
+    "id": "P43",
+    "nombre": "Migración a la nube 43",
+    "cliente": "Seguros del Plata",
+    "semana_inicio": 5,
+    "duracion_semanas": 10,
+    "critico": false,
+    "nivel_minimo": 2,
+    "requerimientos": {
+      "bi": 10
+    }
+  },
+  {
+    "id": "P44",
+    "nombre": "Integración de sistemas 44",
+    "cliente": "Banco Austral",
+    "semana_inicio": 3,
+    "duracion_semanas": 6,
+    "critico": true,
+    "nivel_minimo": 3,
+    "requerimientos": {
+      "gestion": 16,
+      "ml": 8
+    }
+  },
+  {
+    "id": "P45",
+    "nombre": "Integración de sistemas 45",
+    "cliente": "Salud Integral",
+    "semana_inicio": 9,
+    "duracion_semanas": 7,
+    "critico": false,
+    "nivel_minimo": 2,
+    "requerimientos": {
+      "bi": 8
+    }
+  },
+  {
+    "id": "P46",
+    "nombre": "Reportería regulatoria 46",
+    "cliente": "Seguros del Plata",
+    "semana_inicio": 34,
+    "duracion_semanas": 4,
+    "critico": false,
+    "nivel_minimo": 3,
+    "requerimientos": {
+      "gestion": 20
+    }
+  },
+  {
+    "id": "P47",
+    "nombre": "Tablero de indicadores 47",
+    "cliente": "Seguros del Plata",
+    "semana_inicio": 8,
+    "duracion_semanas": 12,
+    "critico": true,
+    "nivel_minimo": 2,
+    "requerimientos": {
+      "frontend": 20,
+      "cloud": 20
+    }
+  },
+  {
+    "id": "P48",
+    "nombre": "Modelo predictivo 48",
+    "cliente": "Salud Integral",
+    "semana_inicio": 9,
+    "duracion_semanas": 4,
+    "critico": false,
+    "nivel_minimo": 3,
+    "requerimientos": {
+      "gestion": 16,
+      "ml": 8
+    }
+  },
+  {
+    "id": "P49",
+    "nombre": "Data lake 49",
+    "cliente": "Logística Sur",
+    "semana_inicio": 38,
+    "duracion_semanas": 11,
+    "critico": false,
+    "nivel_minimo": 3,
+    "requerimientos": {
+      "sql": 12,
+      "qa": 16,
+      "gestion": 20
+    }
+  },
+  {
+    "id": "P50",
+    "nombre": "Automatización de pruebas 50",
+    "cliente": "Telco Andina",
+    "semana_inicio": 27,
+    "duracion_semanas": 4,
+    "critico": false,
+    "nivel_minimo": 2,
+    "requerimientos": {
+      "sql": 20,
+      "qa": 16
+    }
+  },
+  {
+    "id": "P51",
+    "nombre": "Reportería regulatoria 51",
+    "cliente": "Energía Pampa",
+    "semana_inicio": 31,
+    "duracion_semanas": 10,
+    "critico": true,
+    "nivel_minimo": 2,
+    "requerimientos": {
+      "gestion": 12,
+      "qa": 16,
+      "python": 16
+    }
+  },
+  {
+    "id": "P52",
+    "nombre": "Modelo predictivo 52",
+    "cliente": "Telco Andina",
+    "semana_inicio": 1,
+    "duracion_semanas": 5,
+    "critico": true,
+    "nivel_minimo": 2,
+    "requerimientos": {
+      "python": 16,
+      "cloud": 8
+    }
+  },
+  {
+    "id": "P53",
+    "nombre": "Automatización de pruebas 53",
+    "cliente": "Energía Pampa",
+    "semana_inicio": 47,
+    "duracion_semanas": 6,
+    "critico": false,
+    "nivel_minimo": 2,
+    "requerimientos": {
+      "gestion": 16,
+      "bi": 10
+    }
+  },
+  {
+    "id": "P54",
+    "nombre": "Integración de sistemas 54",
+    "cliente": "Banco Austral",
+    "semana_inicio": 27,
+    "duracion_semanas": 12,
+    "critico": true,
+    "nivel_minimo": 3,
+    "requerimientos": {
+      "cloud": 20,
+      "qa": 20
+    }
+  },
+  {
+    "id": "P55",
+    "nombre": "Data lake 55",
+    "cliente": "Logística Sur",
+    "semana_inicio": 39,
+    "duracion_semanas": 11,
+    "critico": false,
+    "nivel_minimo": 2,
+    "requerimientos": {
+      "qa": 20,
+      "bi": 16
+    }
+  },
+  {
+    "id": "P56",
+    "nombre": "Reportería regulatoria 56",
+    "cliente": "Salud Integral",
+    "semana_inicio": 26,
+    "duracion_semanas": 7,
+    "critico": false,
+    "nivel_minimo": 2,
+    "requerimientos": {
+      "qa": 10,
+      "bi": 20,
+      "frontend": 20
+    }
+  },
+  {
+    "id": "P57",
+    "nombre": "Migración a la nube 57",
+    "cliente": "Salud Integral",
+    "semana_inicio": 28,
+    "duracion_semanas": 9,
+    "critico": false,
+    "nivel_minimo": 2,
+    "requerimientos": {
+      "gestion": 8,
+      "python": 16,
+      "frontend": 12
+    }
+  },
+  {
+    "id": "P58",
+    "nombre": "Migración a la nube 58",
+    "cliente": "Agro Litoral",
+    "semana_inicio": 47,
+    "duracion_semanas": 9,
+    "critico": false,
+    "nivel_minimo": 2,
+    "requerimientos": {
+      "qa": 20,
+      "ml": 8
+    }
+  },
+  {
+    "id": "P59",
+    "nombre": "Integración de sistemas 59",
+    "cliente": "Agro Litoral",
+    "semana_inicio": 10,
+    "duracion_semanas": 7,
+    "critico": true,
+    "nivel_minimo": 3,
+    "requerimientos": {
+      "sql": 8
+    }
+  },
+  {
+    "id": "P60",
+    "nombre": "Data lake 60",
+    "cliente": "Energía Pampa",
+    "semana_inicio": 26,
+    "duracion_semanas": 4,
+    "critico": false,
+    "nivel_minimo": 2,
+    "requerimientos": {
+      "qa": 10,
+      "sql": 10
+    }
+  },
+  {
+    "id": "P61",
+    "nombre": "Reportería regulatoria 61",
+    "cliente": "Seguros del Plata",
+    "semana_inicio": 13,
+    "duracion_semanas": 5,
+    "critico": false,
+    "nivel_minimo": 2,
+    "requerimientos": {
+      "ml": 16,
+      "sql": 12,
+      "bi": 20
+    }
+  },
+  {
+    "id": "P62",
+    "nombre": "Automatización de pruebas 62",
+    "cliente": "Agro Litoral",
+    "semana_inicio": 39,
+    "duracion_semanas": 6,
+    "critico": false,
+    "nivel_minimo": 2,
+    "requerimientos": {
+      "qa": 16,
+      "frontend": 16,
+      "ml": 8
+    }
+  },
+  {
+    "id": "P63",
+    "nombre": "Automatización de pruebas 63",
+    "cliente": "Telco Andina",
+    "semana_inicio": 43,
+    "duracion_semanas": 7,
+    "critico": true,
+    "nivel_minimo": 2,
+    "requerimientos": {
+      "cloud": 20,
+      "python": 16,
+      "frontend": 12
+    }
+  }
+]

@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.pytest_cache/
+logs/*.log
+logs/*.jsonl
+data/processed/vectorstore/
+data/processed/cache/
+data/processed/tfidf.pkl
+reports/eval_*.json
+*.egg-info/

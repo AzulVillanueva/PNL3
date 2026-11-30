@@ -1,0 +1,58 @@
+# Configuración externa del sistema. Las credenciales van en .env, nunca acá.
+proyecto:
+  nombre: asistente-asignacion-equipos
+  semana_simulacion: 24          # semana del año que se simula
+
+rutas:
+  datos_raw: data/raw
+  datos_procesados: data/processed
+  vectorstore: data/processed/vectorstore
+  cache_llm: data/processed/cache
+  eval: data/eval/consultas.json
+  reportes: reports
+  logs: logs
+
+llm:
+  proveedor: anthropic           # anthropic | openai | mock (solo pruebas). Se puede pisar con LLM_PROVIDER
+  temperatura: 0.0               # solo para modelos que la admiten (los Claude actuales no)
+  max_tokens:                    # tope de salida por tamaño de modelo (consumo acotado)
+    chico: 1500
+    grande: 3000
+  modelos:                       # selección dinámica de modelo por tarea (costo/latencia)
+    anthropic: { chico: claude-haiku-5-5, grande: claude-sonnet-5-5 }
+    openai:    { chico: gpt-5-mini,       grande: gpt-5 }
+  precios_usd_por_millon:        # para estimar costo; ajustar a la lista de precios vigente
+    chico:  { entrada: 1.0, salida: 5.0 }
+    grande: { entrada: 3.0, salida: 15.0 }
+  cache: true
+
+rag:
+  embeddings: sentence_transformers  # sentence_transformers | tfidf (sin descargas)
+  modelo_embeddings: sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2
+  reranker: cross_encoder        # cross_encoder | lexico
+  modelo_reranker: cross-encoder/mmarco-mMiniLMv2-L12-H384-v1
+  coleccion: corpus_asignacion
+  k_reglas: 4
+  k_evidencia: 4
+  candidatos_por_k: 3            # se recuperan k*3 candidatos y se re-rankean
+  max_caracteres_contexto: 6000  # límite del contexto enviado al LLM
+  embeddings_enriquecidos: true  # antepone documento y sección al texto antes de embeber
+  recuperar_relacionadas: true   # trae la versión reemplazada de una regla vigente
+
+motor:
+  max_proyectos_por_persona: 3   # regla R-02 (v2)
+  min_horas_por_asignacion: 4    # regla R-03 (v2)
+  tiempo_limite_s: 10
+  pesos: { faltante: 1000, cambio: 10, fragmentacion: 1 }
+
+agentes:
+  max_iteraciones_correccion: 2
+
+seguridad:
+  max_largo_consulta: 500
+  rate_limit_por_minuto: 30
+  fuentes_permitidas: [reglas, perfiles, historial]
+  max_bytes_documento: 200000
+
+logging:
+  nivel: INFO

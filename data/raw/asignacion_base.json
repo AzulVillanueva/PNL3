@@ -1,0 +1,164 @@
+[
+  {
+    "persona_id": "E01",
+    "proyecto_id": "P02",
+    "habilidad": "ml",
+    "horas": 8
+  },
+  {
+    "persona_id": "E01",
+    "proyecto_id": "P02",
+    "habilidad": "python",
+    "horas": 20
+  },
+  {
+    "persona_id": "E03",
+    "proyecto_id": "P08",
+    "habilidad": "cloud",
+    "horas": 8
+  },
+  {
+    "persona_id": "E05",
+    "proyecto_id": "P06",
+    "habilidad": "frontend",
+    "horas": 20
+  },
+  {
+    "persona_id": "E07",
+    "proyecto_id": "P10",
+    "habilidad": "python",
+    "horas": 20
+  },
+  {
+    "persona_id": "E07",
+    "proyecto_id": "P10",
+    "habilidad": "gestion",
+    "horas": 20
+  },
+  {
+    "persona_id": "E08",
+    "proyecto_id": "P07",
+    "habilidad": "sql",
+    "horas": 12
+  },
+  {
+    "persona_id": "E08",
+    "proyecto_id": "P07",
+    "habilidad": "gestion",
+    "horas": 12
+  },
+  {
+    "persona_id": "E12",
+    "proyecto_id": "P07",
+    "habilidad": "ml",
+    "horas": 20
+  },
+  {
+    "persona_id": "E14",
+    "proyecto_id": "P04",
+    "habilidad": "bi",
+    "horas": 10
+  },
+  {
+    "persona_id": "E14",
+    "proyecto_id": "P04",
+    "habilidad": "frontend",
+    "horas": 12
+  },
+  {
+    "persona_id": "E15",
+    "proyecto_id": "P05",
+    "habilidad": "ml",
+    "horas": 20
+  },
+  {
+    "persona_id": "E16",
+    "proyecto_id": "P01",
+    "habilidad": "qa",
+    "horas": 10
+  },
+  {
+    "persona_id": "E16",
+    "proyecto_id": "P01",
+    "habilidad": "frontend",
+    "horas": 8
+  },
+  {
+    "persona_id": "E16",
+    "proyecto_id": "P03",
+    "habilidad": "frontend",
+    "horas": 3
+  },
+  {
+    "persona_id": "E16",
+    "proyecto_id": "P03",
+    "habilidad": "gestion",
+    "horas": 8
+  },
+  {
+    "persona_id": "E19",
+    "proyecto_id": "P10",
+    "habilidad": "qa",
+    "horas": 10
+  },
+  {
+    "persona_id": "E19",
+    "proyecto_id": "P12",
+    "habilidad": "sql",
+    "horas": 12
+  },
+  {
+    "persona_id": "E19",
+    "proyecto_id": "P12",
+    "habilidad": "qa",
+    "horas": 16
+  },
+  {
+    "persona_id": "E20",
+    "proyecto_id": "P03",
+    "habilidad": "sql",
+    "horas": 20
+  },
+  {
+    "persona_id": "E20",
+    "proyecto_id": "P03",
+    "habilidad": "frontend",
+    "horas": 17
+  },
+  {
+    "persona_id": "E23",
+    "proyecto_id": "P09",
+    "habilidad": "frontend",
+    "horas": 16
+  },
+  {
+    "persona_id": "E25",
+    "proyecto_id": "P09",
+    "habilidad": "ml",
+    "horas": 10
+  },
+  {
+    "persona_id": "E25",
+    "proyecto_id": "P12",
+    "habilidad": "ml",
+    "horas": 10
+  },
+  {
+    "persona_id": "E26",
+    "proyecto_id": "P05",
+    "habilidad": "gestion",
+    "horas": 12
+  },
+  {
+    "persona_id": "E28",
+    "proyecto_id": "P11",
+    "habilidad": "frontend",
+    "horas": 10
+  },
+  {
+    "persona_id": "E28",
+    "proyecto_id": "P11",
+    "habilidad": "qa",
+    "horas": 8
+  }
+]

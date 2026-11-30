@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "asignacion"
+version = "0.1.0"
+description = "Asistente multiagente que simula el impacto de cambios de disponibilidad en la asignación de equipos (PLN III, FIUBA)."
+authors = [{ name = "Cecilia Azul Villanueva" }]
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
